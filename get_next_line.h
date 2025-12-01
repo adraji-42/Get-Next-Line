@@ -6,7 +6,7 @@
 /*   By: adraji <adraji@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/11/14 18:14:29 by adraji            #+#    #+#             */
-/*   Updated: 2025/11/30 18:09:27 by adraji           ###   ########.fr       */
+/*   Updated: 2025/12/01 11:08:39 by adraji           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,7 +14,7 @@
 # define GET_NEXT_LINE_H
 
 # ifndef BUFFER_SIZE
-#  define BUFFER_SIZE 200
+#  define BUFFER_SIZE 1
 # endif
 
 # include <stdio.h>
@@ -26,6 +26,6 @@ size_t	ft_strlen(const char *s);
 char	*ft_strdup(const char *s1);
 char	*ft_strchr(const char *s, int c);
 void	ft_strcpy_rest(char *dest, char *src);
-char	*ft_strjoin(const char *s1, const char *s2);
+char	*ft_strjoin(char const *s1, const char *s2);
 
 #endif
